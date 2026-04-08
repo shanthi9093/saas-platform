@@ -1,10 +1,10 @@
 #!/bin/bash
-# Quick start script for Nexus Platform
+# Quick start script for SAAS Platform
 
 set -e
 
 echo ""
-echo "🚀 Starting Nexus Platform..."
+echo "🚀 Starting SAAS Platform..."
 echo ""
 
 # ── Backend ───────────────────────────────────────────────────
@@ -46,7 +46,7 @@ echo ""
 echo "   Frontend:  http://localhost:5173"
 echo "   API Docs:  http://localhost:8000/docs"
 echo ""
-echo "   Admin:     admin@nexus.com / admin123"
+echo "   Admin:     admin@saas.com / admin123"
 echo ""
 echo "Press Ctrl+C to stop all services."
 

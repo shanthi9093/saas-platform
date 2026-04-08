@@ -1,4 +1,4 @@
-# Nexus — Subscription-Based Content Platform
+# SAAS — Subscription-Based Content Platform
 
 A full-stack SaaS application with Admin Dashboard built with **FastAPI + React + Stripe**.
 
@@ -102,7 +102,7 @@ After running `seed_admin.py` and using the `/admin/seed` endpoint (or clicking 
 
 | Role | Email | Password |
 |------|-------|----------|
-| Admin | admin@nexus.com | admin123 |
+| Admin | admin@saas.com | admin123 |
 | Creator | creator1@demo.com | password123 |
 | Creator | creator2@demo.com | password123 |
 | Subscriber | subscriber1@demo.com | password123 |
